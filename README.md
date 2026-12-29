@@ -7,3 +7,6 @@ weather app in the terminal using only characters or ASCII art
 
 This is testing data collection from OpenWeather. To use, you'll need a free API key from their website.
 Also, there isn't really an easy way to run this program so...
+
+
+"cloudsy"
