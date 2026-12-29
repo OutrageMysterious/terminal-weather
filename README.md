@@ -10,3 +10,5 @@ Also, there isn't really an easy way to run this program so...
 
 
 "cloudsy"
+
+The only file that will be the code is the main.py file, the others are stuff needed for VSCode to install packages and stuff.
